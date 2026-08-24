@@ -7,8 +7,6 @@
 
 A low-level, from-scratch DNS resolver built in pure Go. This project bypasses standard library HTTP/DNS clients to manually construct binary DNS queries, interface directly with UDP sockets, and deserialize raw byte responses from Cloudflare's public resolver.
 
-> **Kernel Mode Activated:** Built by Gummybearansh to engineer uncompromising backend infrastructure.
-
 ## 🚀 The Tech Real: How it Works
 
 Under the hood, this project manually implements the core specifications of the Domain Name System (RFC 1035):
@@ -41,7 +39,9 @@ go build -o resolver main.go
 ./resolver google.com
 ```
 
-### Output Example
+## 🎮 Interacting with the System
+
+When executing the binary, it will display the full byte-level footprint of the operation:
 
 ```text
 Hex Request:
@@ -54,3 +54,8 @@ Hex Request:
 IP Resolved:
 142.250.190.46
 ```
+
+<br>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer&text=Built%20by%20Gummybearansh:%20Building%20uncompromising%20backend%20infrastructure&fontSize=24&fontAlignY=38&animation=fadeIn" width="100%"/>
+</div>
