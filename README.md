@@ -22,5 +22,5 @@
 
 <br>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=timeGradient&height=80&text=Built%20by%20Gummybearansh:%20Building%20uncompromising%20backend%20infrastructure&fontSize=18&fontColor=ffffff&fontAlignY=50" width="100%"/>
+  <img src="./footer.svg" width="100%"/>
 </div>
